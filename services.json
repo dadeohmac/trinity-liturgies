@@ -1,6 +1,21 @@
 {
  "services": [
   {
+   "date": "2026-11-29",
+   "title": "Advent 1",
+   "url": "https://www.dropbox.com/scl/fi/v53su6vpeb2gcfkvpvdbz/261129-Advent-1-11-29-26.mp4?rlkey=ga7b3cxx7u5zva1mtehxvf745&raw=1"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Christ the King",
+   "url": "https://www.dropbox.com/scl/fi/t4gqclpbcqgdkc05arfra/261122-Pentecost-Last-11-22-26.mp4?rlkey=aoy4y05mqszmvzx8hwfxmg82j&raw=1"
+  },
+  {
+   "date": "2026-11-15",
+   "title": "Pentecost 25",
+   "url": "https://www.dropbox.com/scl/fi/lthj9f1rrcq7tiwo61xba/261115-Pentecost-25-11-15-26.mp4?rlkey=6r5ys8s1qemigs1aebx3cq4zz&raw=1"
+  },
+  {
    "date": "2026-11-08",
    "title": "Pentecost 24",
    "url": "https://www.dropbox.com/scl/fi/ctgl42up36tz1e0kspdgj/261108-Pentecost-24-11-8-26.mp4?rlkey=akj6v6dqhk6aaztj0xvc5c98z&raw=1"
@@ -511,5 +526,5 @@
   }
  ],
  "latestFacebook": "https://www.facebook.com/trinitycolumbus/videos/1512803704038393/",
- "checked": "2026-12-01"
+ "checked": "2026-12-04"
 }
