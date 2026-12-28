@@ -1,6 +1,36 @@
 {
  "services": [
   {
+   "date": "2026-12-24",
+   "title": "Christmas Eve 8:30 Festival Eucharist",
+   "url": "https://www.dropbox.com/scl/fi/ggmcou9jytcybg4pjaugh/261224-Christmas-Eve-830-12-24-26.mp4?rlkey=czi2kjtspcg3of67ts41cw5a0&raw=1"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Christmas Eve 5:30 Family Service",
+   "url": "https://www.dropbox.com/scl/fi/tc4242tkvy3dcpwlnjd4c/261224-Christmas-Eve-530-12-24-26.mp4?rlkey=ql6aojnqoehacayldpwdq8gi6&raw=1"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Lessons and Carols",
+   "url": "https://www.dropbox.com/scl/fi/xejfk4ap5nh7gt23k0pzl/261220-Lessons-and-Carols-12-20-26.mp4?rlkey=y53zjt2510qednx03ud6gm674&raw=1"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Advent 4",
+   "url": "https://www.dropbox.com/scl/fi/grwfrgxktqrmrdfp6qdev/261220-Advent-4-12-20-26.mp4?rlkey=uhls0eplmezxupk0a0v7jnm0p&raw=1"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Advent 3",
+   "url": "https://www.dropbox.com/scl/fi/sbh8w6zet04m4vky1jkk1/261213-Advent-3-12-13-26.mp4?rlkey=flq3su8k597dje87nt316ar6r&raw=1"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Advent 2",
+   "url": "https://www.dropbox.com/scl/fi/fjvb8v7o1b7u64yhim2eu/261206-Advent-2-12-6-26.mp4?rlkey=36ls24lthejhpnbr752g6x3lj&raw=1"
+  },
+  {
    "date": "2026-11-29",
    "title": "Advent 1",
    "url": "https://www.dropbox.com/scl/fi/v53su6vpeb2gcfkvpvdbz/261129-Advent-1-11-29-26.mp4?rlkey=ga7b3cxx7u5zva1mtehxvf745&raw=1"
@@ -773,6 +803,6 @@
    "title": "Pentecost 7"
   }
  ],
- "latestFacebook": "https://www.facebook.com/trinitycolumbus/videos/1870529123965634/",
- "checked": "2026-12-21"
+ "latestFacebook": "https://www.facebook.com/trinitycolumbus/videos/1143290205200534/",
+ "checked": "2026-12-28"
 }
